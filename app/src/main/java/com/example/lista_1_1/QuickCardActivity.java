@@ -15,7 +15,7 @@ public class QuickCardActivity extends AppCompatActivity {
         // najpierw dane z intentu
 
         Intent intent = getIntent();
-
+// changes
         BussinesCard card = (BussinesCard) getIntent().getSerializableExtra("card");
 
 
