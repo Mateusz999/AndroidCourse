@@ -6,7 +6,6 @@ import android.view.View;
 import android.widget.EditText;
 import android.widget.Toast;
 
-import java.util.HashMap;
 import androidx.appcompat.app.AppCompatActivity;
 import java.util.LinkedHashSet;
 import java.util.ArrayList;
@@ -37,7 +36,7 @@ public class GeneratorMenu extends   AppCompatActivity {
         }
 
 
-// finish
+
         if (amountOfCardsToGenerate <= 0) {
             Toast.makeText(this, "Number must be greater than 0.", Toast.LENGTH_SHORT).show();
             return;
@@ -47,7 +46,7 @@ public class GeneratorMenu extends   AppCompatActivity {
 
         for( int i = 0;i<amountOfCardsToGenerate;i++){
             cardSet.add(CardGenerator.generateRandomCard());
-        };
+        }
 
         ArrayList<BussinesCard> cardList = new ArrayList<>(cardSet);
 
