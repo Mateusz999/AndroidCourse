@@ -22,6 +22,8 @@
         </activity>
         <activity android:name=".FullCardActivity" />
         <activity android:name=".QuickCardActivity" />
+        <activity android:name=".CardSwapper" />
+        <activity android:name="com.example.lista_1_1.GeneratorMenu" />
     </application>
 
 </manifest>

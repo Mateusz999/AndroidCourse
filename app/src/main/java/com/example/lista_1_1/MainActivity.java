@@ -51,6 +51,13 @@ public class MainActivity extends AppCompatActivity {
         startActivity(intent);
     }
 
+    public void generatorMenuOpen(View view) {
+
+        Intent intent = new Intent(this,GeneratorMenu.class);
+
+        startActivity(intent);
+    }
+
     public void quickCardViewOpen(View view){
         EditText firstNameInput = findViewById(R.id.firstNameInput);
         EditText lastNameInput = findViewById(R.id.lastNameInput);

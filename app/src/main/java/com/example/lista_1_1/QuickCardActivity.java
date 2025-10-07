@@ -29,7 +29,6 @@ public class QuickCardActivity extends AppCompatActivity {
 
 
     public void backToMain(View view){
-        Intent intent = new Intent(this, MainActivity.class);
-        startActivity(intent);
+        Navigator.backToMain(this);
     }
 }
