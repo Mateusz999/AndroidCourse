@@ -2,6 +2,7 @@ package com.example.lista_1_1;
 
 import android.os.Bundle;
 import android.view.View;
+import android.widget.Button;
 import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -47,13 +48,31 @@ public class CardSwapper extends AppCompatActivity {
     }
 
     public void nextCard(View view) {
-        counter = (counter + 1) % receivedList.size();
-        showCard(counter);
+        Button nextButton = findViewById(R.id.backToMain3);
+        counter = (counter + 1);
+
+        if(counter > receivedList.size()-1){
+
+            nextButton.setEnabled(false);
+        }
+        else{
+            nextButton.setEnabled(true);
+            showCard(counter);
+        }
     }
 
     public void prevCard(View view) {
-        counter = (counter - 1 + receivedList.size()) % receivedList.size();
+        counter = counter-1;
         showCard(counter);
+        Button nextButton = findViewById(R.id.backToMain3);
+
+        if(counter > receivedList.size()-1){
+
+            nextButton.setEnabled(false);
+        }
+        else{
+            nextButton.setEnabled(true);
+        }
     }
 
     public void backToGeneratorMenu(View view) {
