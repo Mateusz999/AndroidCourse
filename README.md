@@ -2,7 +2,7 @@
 
 Welcome to my repository of assignments from the **Android Development Fundamentals** course. This project showcases my journey through learning the essentials of Android app development — from crafting intuitive user interfaces to understanding the activity lifecycle and implementing core app logic.
 
-> 🚀 **Focus Areas**: UI Design · Activity Lifecycle · App Logic · XML Layouts · Kotlin Basics
+> 🚀 **Focus Areas**: UI Design · Activity Lifecycle · App Logic · XML Layouts · Jaa=va Basics
 
 ---
 
@@ -12,7 +12,7 @@ This course is designed to introduce students to the foundational concepts of An
 
 - 📐 Designing responsive and user-friendly interfaces using XML
 - 🔄 Managing activity lifecycle events and preserving state
-- 🧠 Implementing app logic with Kotlin
+- 🧠 Implementing app logic with Java
 - 🧩 Working with views, intents, and navigation
 - 🗂️ Structuring projects for scalability and maintainability
 
@@ -29,8 +29,3 @@ Below is a curated list of completed assignments. Each one includes a brief desc
 
 ---
 
-## 📦 How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/android-course-assignments.git
